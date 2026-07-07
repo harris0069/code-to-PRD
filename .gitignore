@@ -1,0 +1,15 @@
+# 编辑器
+.idea/
+.vscode/
+*.swp
+
+# Excel 临时文件
+~$*.xlsx
+
+# 本地临时文档
+*.tmp
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db
